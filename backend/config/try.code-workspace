@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "recommender",
+			"path": "../../../online-auction-main/online-auction-main/recommender"
+		},
+		{
+			"name": "smart_auction(a)",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
